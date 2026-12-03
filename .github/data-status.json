@@ -1,8 +1,8 @@
 {
-  "checkedDay": "2026-10-31",
-  "sourceDate": "2026-10-29",
-  "stations": 23783,
-  "priceCount": 92138,
-  "checkedAt": "2026-10-31T07:28:21.562Z",
-  "snapshotHash": "caa3ca82abef3a42fe1a16c375e5bd76930ee22045c66085708fc7dd352d3ebb"
+  "checkedDay": "2026-12-03",
+  "sourceDate": "2026-12-02",
+  "stations": 23841,
+  "priceCount": 92253,
+  "checkedAt": "2026-12-03T10:24:04.125Z",
+  "snapshotHash": "696dbec52ec6cae661003ea72e576b9ae1385a0eadc7afff60e5aad8aecbcb00"
 }
