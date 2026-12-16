@@ -1,8 +1,8 @@
 {
-  "checkedDay": "2026-12-13",
-  "sourceDate": "2026-12-12",
+  "checkedDay": "2026-12-16",
+  "sourceDate": "2026-12-14",
   "stations": 23848,
-  "priceCount": 92181,
-  "checkedAt": "2026-12-13T23:55:26.235Z",
-  "snapshotHash": "fda20092fcf6fed3fb6dfa4af5b81bd128f43522dfe24a4894d2cecc9eb22129"
+  "priceCount": 92184,
+  "checkedAt": "2026-12-16T03:48:27.056Z",
+  "snapshotHash": "8b288f63ca15dd9dec88da87f0bbceb62e79d7c8f0d7c4540b7cb59f3bab9287"
 }
